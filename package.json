@@ -1,0 +1,39 @@
+{
+	"name": "seeme",
+	"version": "1.0.0",
+	"description": "SeeMe — 习惯打卡、任务管理、记账，一体追踪你的生活。",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"version": "node version-bump.mjs && git add manifest.json versions.json",
+		"lint": "eslint ."
+	},
+	"keywords": [],
+	"author": "Gina",
+	"license": "0-BSD",
+	"devDependencies": {
+		"@eslint/js": "^9.39.4",
+		"@types/moment": "^2.11.29",
+		"@types/node": "^22.15.17",
+		"@types/react": "^19.2.17",
+		"@types/react-dom": "^19.2.3",
+		"esbuild": "0.25.5",
+		"eslint": "^9.39.4",
+		"eslint-plugin-obsidianmd": "^0.3.0",
+		"globals": "^17.6.0",
+		"install": "^0.13.0",
+		"jiti": "^2.6.1",
+		"moment": "^2.30.1",
+		"obsidian": "latest",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.59.1"
+	},
+	"dependencies": {
+		"animal-island-ui": "^0.9.8",
+		"lunar-javascript": "^1.7.7",
+		"react": "^19.2.7",
+		"react-dom": "^19.2.7"
+	}
+}
